@@ -1,16 +1,16 @@
 {
- "stand": "2026-12-15T06:02:14.463Z",
+ "stand": "2026-12-18T08:37:24.116Z",
  "quelle": "öffentlicher Kalender von Alps Resorts, booking.alps-resorts.com",
  "hinweis": "Verbindlich ist der Kalender bei Alps Resorts. Von ist die erste freie Nacht, bis der Tag der Abreise.",
  "link": "{seite}?FRMEntrada={von TT/MM/JJJJ}&FRMSalida={bis TT/MM/JJJJ}&FRMAdultos={gaeste}",
  "chalets": {
   "ARVE 32": {
    "seite": "https://booking.alps-resorts.com/vermietung/chalet-turrach-deluxe-superior-chalet-32-mit-sauna-hot-tub-531615.html",
-   "ab": "2026-12-16",
+   "ab": "2026-12-19",
    "bis": "2027-11-30",
    "frei": [
     [
-     "2026-12-17",
+     "2026-12-19",
      "2026-12-20"
     ],
     [
@@ -49,13 +49,9 @@
   },
   "ARVE 29": {
    "seite": "https://booking.alps-resorts.com/vermietung/chalet-turrach-premium-superior-chalet-29-mit-sauna-hot-tub-513358.html",
-   "ab": "2026-12-16",
+   "ab": "2026-12-19",
    "bis": "2027-11-30",
    "frei": [
-    [
-     "2026-12-16",
-     "2026-12-19"
-    ],
     [
      "2027-01-06",
      "2027-01-14"
@@ -82,10 +78,6 @@
     ],
     [
      "2027-06-02",
-     "2027-06-12"
-    ],
-    [
-     "2027-06-19",
      "2027-08-22"
     ],
     [
@@ -142,10 +134,10 @@
  "leiste": {
   "regel": "kurzfristig",
   "chalet": "ARVE 29",
-  "von": "2026-12-16",
-  "bis": "2026-12-19",
-  "naechte": 3,
-  "rabatt": "15 %",
-  "text": "Kurzfristig frei: 3 Nächte in ARVE 29, 16. bis 19. Dezember. Mit 15 % Rabatt."
+  "von": "2027-01-06",
+  "bis": "2027-01-14",
+  "naechte": 8,
+  "rabatt": "10 %",
+  "text": "Kurzfristig frei: 8 Nächte in ARVE 29, 6. bis 14. Januar. Mit 10 % Rabatt."
  }
 }
