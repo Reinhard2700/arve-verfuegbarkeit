@@ -113,13 +113,13 @@
  ],
  "rabatte": [
   {
-   "satz": "15 %",
+   "satz": "20 %",
    "von": "2026-12-09",
    "bis": "2026-12-25",
    "buchenBis": "2026-12-31"
   },
   {
-   "satz": "10 %",
+   "satz": "15 %",
    "von": "2026-12-26",
    "bis": "2027-01-30",
    "buchenBis": "2026-12-31"
@@ -137,7 +137,7 @@
   "von": "2027-01-06",
   "bis": "2027-01-14",
   "naechte": 8,
-  "rabatt": "10 %",
-  "text": "Kurzfristig frei: 8 Nächte in ARVE 29, 6. bis 14. Januar. Mit 10 % Rabatt."
+  "rabatt": "15 %",
+  "text": "Kurzfristig frei: 8 Nächte in ARVE 29, 6. bis 14. Januar. Mit 15 % Rabatt."
  }
 }
