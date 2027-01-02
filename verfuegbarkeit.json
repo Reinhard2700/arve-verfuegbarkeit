@@ -1,12 +1,12 @@
 {
- "stand": "2027-01-01T20:58:18.100Z",
+ "stand": "2027-01-02T05:31:39.324Z",
  "quelle": "öffentlicher Kalender von Alps Resorts, booking.alps-resorts.com",
  "hinweis": "Verbindlich ist der Kalender bei Alps Resorts. Von ist die erste freie Nacht, bis der Tag der Abreise.",
  "link": "{seite}?FRMEntrada={von TT/MM/JJJJ}&FRMSalida={bis TT/MM/JJJJ}&FRMAdultos={gaeste}",
  "chalets": {
   "ARVE 32": {
    "seite": "https://booking.alps-resorts.com/vermietung/chalet-turrach-deluxe-superior-chalet-32-mit-sauna-hot-tub-531615.html",
-   "ab": "2027-01-02",
+   "ab": "2027-01-03",
    "bis": "2027-12-31",
    "frei": [
     [
@@ -45,7 +45,7 @@
   },
   "ARVE 29": {
    "seite": "https://booking.alps-resorts.com/vermietung/chalet-turrach-premium-superior-chalet-29-mit-sauna-hot-tub-513358.html",
-   "ab": "2027-01-02",
+   "ab": "2027-01-03",
    "bis": "2027-12-31",
    "frei": [
     [
